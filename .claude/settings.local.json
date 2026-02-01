@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:ai.google.dev)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(curl:*)",
+      "Bash(pnpm add:*)",
+      "Bash(pnpm dev)",
+      "Bash(gh api:*)",
+      "Bash(ls:*)",
+      "Bash(node -e:*)",
+      "WebFetch(domain:ui.nuxt.com)",
+      "WebFetch(domain:sdk.vercel.ai)",
+      "WebFetch(domain:ai-sdk.dev)",
+      "Bash(pnpm typecheck:*)",
+      "Bash(findstr:*)",
+      "Bash(pnpm lint:*)",
+      "Bash(pnpm eslint:*)",
+      "WebFetch(domain:docs.langchain.com)",
+      "WebFetch(domain:langchain-ai.github.io)",
+      "WebFetch(domain:www.npmjs.com)",
+      "Bash(find:*)",
+      "Bash(grep:*)",
+      "Bash(pnpm build:plugin:*)",
+      "Bash(powershell -Command \"\\(Get-Item ''C:\\\\workspace\\\\ux-ai-studio\\\\plugin\\\\dist\\\\code.js''\\).Length\")"
+    ]
+  },
+  "enabledPlugins": {
+    "vue@nuxt-skills": true,
+    "nuxt@nuxt-skills": true,
+    "nuxt-ui@nuxt-skills": true
+  }
+}
